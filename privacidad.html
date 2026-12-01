@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidad | Estrellas de La Serena</title>
+<meta name="description" content="Qué datos pide la reserva de Estrellas de La Serena, para qué se usan, dónde se guardan, cuánto tiempo y cómo borrarlos. En español y en inglés.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Privacidad | Estrellas de La Serena"><meta property="og:description" content="Qué datos pide la reserva de Estrellas de La Serena, para qué se usan, dónde se guardan, cuánto tiempo y cómo borrarlos. En español y en inglés."><meta property="og:type" content="website">
+<meta name="theme-color" content="#0d1629">
+<link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cab"><div class="ancho">
+<a class="marca" href="index.html"><img src="img/favicon.svg" alt="" width="32" height="32"><span>Estrellas de La Serena</span></a>
+<nav aria-label="Principal"><a href="index.html#nubes">¿Y si hay nubes?</a><a href="con-quien.html">¿Con quién vienes?</a><a href="grupos.html">Grupos</a><a href="index.html#llegar">Cómo llegar</a><a href="mi-reserva.html">Mi reserva</a><a class="lang" href="#en" hreflang="en" lang="en">English</a><a class="boton" href="index.html#reservar">Reservar</a></nav>
+</div></header>
+<main id="contenido">
+<div class="ancho pagina"><h1>Aviso de privacidad</h1>
+<p><strong>Trabajo de clase.</strong> Estrellas de La Serena es un negocio ficticio. No hace falta que escribas tus datos reales para probar la web.</p>
+<h2>Quién los usa</h2><p>Elena y Miguel, Estrellas de La Serena. Contacto de muestra: hola@estrellasdelaserena.example.</p>
+<h2>Qué pedimos y para qué</h2><ul><li>Nombre y correo, para gestionar tu reserva.</li><li>Idioma, número de personas y, si quieres, el nombre de tu empresa.</li><li>El código de la publicación por la que llegaste, para saber qué publicación funciona. No te identifica.</li><li>Las preguntas que el asistente no sabe contestar. No escribas en ellas datos personales.</li></ul><p>No pedimos tarjeta, teléfono ni datos de salud, y no usamos cookies de publicidad.</p>
+<h2>Con qué permiso</h2><p>Para hacer la reserva que nos pides (contrato), después de que aceptes este aviso.</p>
+<h2>Dónde se guardan y cuánto tiempo</h2><p>En esta versión, solo en tu navegador (localStorage): no se envían a ningún servidor. Se quedan ahí hasta que los borres con el botón de abajo. No se ceden a nadie.</p>
+<h2>Tus derechos</h2><p>Puedes ver, corregir, llevarte o borrar tus datos, oponerte a su uso y reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+<p style="margin-top:20px"><button class="boton oscuro" type="button" id="borrar">Borrar mis datos de este navegador</button> <span id="borrado" role="status"></span></p>
+<div lang="en" id="en" style="margin-top:80px"><h2 style="font-size:2.2rem">Privacy notice</h2>
+<p><strong>Class project.</strong> Estrellas de La Serena is a fictional business. You do not need to enter real details to try the website.</p>
+<h3>Who uses your data</h3><p>Elena and Miguel, Estrellas de La Serena. Sample contact: hola@estrellasdelaserena.example.</p>
+<h3>What and why</h3><ul><li>Name and email, to manage your booking.</li><li>Language, number of people and, optionally, your company.</li><li>The code of the post that brought you here. It does not identify you.</li><li>Questions the assistant cannot answer. Please do not include personal data.</li></ul><p>No card, phone or health data, and no advertising cookies.</p>
+<h3>Legal basis</h3><p>To make the booking you ask for (contract), once you accept this notice.</p>
+<h3>Where and how long</h3><p>In this version, only in your browser (localStorage): nothing is sent to a server. It stays there until you delete it with the button above. We share it with nobody.</p>
+<h3>Your rights</h3><p>You can see, correct, export or delete your data, object to its use, and complain to the Spanish Data Protection Agency (aepd.es).</p></div></div>
+<script>document.getElementById("borrar").onclick=function(){try{["estrellas-reservas","estrellas-dudas","estrellas-noches"].forEach(function(k){localStorage.removeItem(k)})}catch(e){}document.getElementById("borrado").textContent="Borrados."}</script>
+</main>
+<footer class="pie"><div class="ancho">
+<div><p><strong>Estrellas de La Serena</strong></p><p>Elena enseña el cielo. Miguel prepara la cena con productores de la zona. La Serena, Badajoz.</p><p>Trabajo de clase: negocio ficticio y pago simulado.</p></div>
+<div><p><strong>Contacto</strong> (datos de muestra)</p><a href="mailto:hola@estrellasdelaserena.example">hola@estrellasdelaserena.example</a></div>
+<div><a href="mi-reserva.html">Mi reserva</a><br><a href="grupos.html">Grupos y empresas</a><br><a href="con-quien.html">¿Con quién vienes?</a><br><a href="privacidad.html">Privacidad</a></div>
+</div></footer>
+<script src="js/datos.js" defer></script>
+<script src="js/cielo.js" defer></script>
+<script src="js/almacen.js" defer></script>
+<script src="js/asistente.js" defer></script>
+</body>
+</html>
