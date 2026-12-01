@@ -28,4 +28,5 @@ Tipos de letra: Young Serif y Figtree (licencia SIL OFL).
 ## Qué hay en las carpetas
 
 - `publicaciones/`: las tres publicaciones de lanzamiento.
+- `redes/`: un post para redes sociales (imagen de Canva hecha con IA), cómo se vería publicado y su texto.
 - `anuncios/`: los ocho anuncios por público (hechos con Canva; imágenes ilustrativas hechas con IA).
